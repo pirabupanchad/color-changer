@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale1.0">
+<title>background picture changer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onloads="defaultpicture('lion')">
+<h1>change background picture</h1>
+<h3>click on the buttons to change the background picture</h3> 
+. buttons
